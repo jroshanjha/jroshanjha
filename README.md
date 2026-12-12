@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://jroshanjha.bio.link">
+  <!-- <a href="https://jroshanjha.bio.link"> -->
+  <a href ="https://jroshanportfolio.streamlit.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/roshan-jha-tech/">
