@@ -263,7 +263,8 @@ I'm always interested in connecting with Data Scientists, AI Engineers, develope
 Whether it's an interesting project, technical discussion, knowledge sharing or collaboration, feel free to reach out.
 
 <p align="center">
-  <a href="https://jroshanjha.bio.link">
+  <!-- <a href="https://jroshanjha.bio.link"> -->
+  <a href = "https://jroshanportfolio.streamlit.app/">
     <img src="https://img.shields.io/badge/🌐%20Personal%20Portfolio-2563EB?style=for-the-badge" />
   </a>
   <a href="https://www.linkedin.com/in/roshan-jha-tech/">
